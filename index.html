@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clock</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>WORLD CLOCK</h1>
+            <nav>
+                <a href="index.html">Clock</a>
+                <a href="stopwatch.html">Stopwatch</a>
+                <a href="alarm.html">Alarm</a>
+            </nav>
+        </header>
+        <div class="clock-selection">
+            <h2 id="country-name">India</h2>
+            <div class="time-display">
+                <div><span id="hours">00</span><p>HRS</p></div>
+                <div><span id="minutes">00</span><p>MIN</p></div>
+                <div><span id="seconds">00</span><p>SEC</p></div>
+            </div>
+
+            <div class="selector">
+                <label for="country">Choose Country:</label>
+                <select id="country">
+                    <option value="Asia/Kolkata">India</option>
+                    <option value="America/New_York">USA (New York)</option>
+                    <option value="Europe/London">UK (London)</option>
+                    <option value="Asia/Tokyo">Japan</option>
+                    <option value="Australia/Sydney">Australia</option>
+                </select>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+    
+</body>
+</html>
