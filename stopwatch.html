@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stopwatch</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>STOPWATCH</h1>
+            <nav>
+                <a href="index.html">Clock</a>
+                <a href="stopwatch.html" class="active">Stopwatch</a>
+                <a href="alarm.html">Alarm</a>
+            </nav>
+        </header>
+
+        <div class="clock-selection">
+            <div class="time-display">
+                <div><span id="sw-hours">00</span><p>HRS</p></div>
+                <div><span id="sw-minutes">00</span><p>MIN</p></div>
+                <div><span id="sw-seconds">00</span><p>SEC</p></div>
+                <div><span id="sw-milliseconds">00</span><p>MS</p></div>
+            </div>
+
+            <div class="buttons">
+                <button id="start">Start</button>
+                <button id="stop">Stop</button>
+                <button id="lap">Lap</button>
+                <button id="reset">Reset</button>
+            </div>
+
+            <ul id="laps"></ul>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
